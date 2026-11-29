@@ -10,7 +10,7 @@ portfolio/
 ├── README.md
 ├── assets/
 │   ├── files/
-│   │   └── CV - ArnoldOchoa - AnalistaBI.pdf
+│   │   └── CV - Arnold Ochoa.pdf
 │   └── images/
 │       ├── alzheimer-preview.jpg
 │       └── n8n-telegram.jpg
