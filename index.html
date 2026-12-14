@@ -203,6 +203,34 @@
         <div class="section-label">Proyectos</div>
         <div class="proj-list">
 
+          <!-- Monitor sísmico del Perú -->
+          <a href="https://github.com/Jheaar/Databricks-sismos-peru" target="_blank" rel="noopener" class="proj-card reveal">
+            <div class="proj-thumb" style="padding:0;overflow:hidden;background:#fff;">
+              <img src="assets/images/sismos-peru.png" alt="Arquitectura del Monitor sísmico del Perú" style="width:100%;height:100%;object-fit:contain;display:block;">
+            </div>
+            <div>
+              <div class="proj-title">
+                Monitor sísmico del Perú
+                <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M7 17L17 7M17 7H7M17 7v10"/>
+                </svg>
+              </div>
+              <p class="proj-desc">
+                Pipeline en Databricks que carga de forma incremental los sismos del Perú desde la API
+                del USGS, con arquitectura por capas (Bronze → Silver → Gold) y un modelo estrella para
+                Power BI. Un Job lo ejecuta a diario y el código se versiona desde una Git folder.
+              </p>
+              <div class="pill-row">
+                <span class="pill">Databricks</span>
+                <span class="pill">SQL</span>
+                <span class="pill">Python</span>
+                <span class="pill">Power BI</span>
+                <span class="pill">Lakeflow Jobs</span>
+                <span class="pill">Git</span>
+              </div>
+            </div>
+          </a>
+
           <!-- Alzheimer Predictor -->
           <a href="https://alzheimer-disease-web.vercel.app/" target="_blank" rel="noopener" class="proj-card reveal">
             <div class="proj-thumb" style="padding:0;overflow:hidden;">
